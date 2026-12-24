@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/header-dark.svg"><img width="100%" alt="Jaydip Chavan — Software Developer · Pune, India" src="./cards/header-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/header-dark.svg?v=3"><img width="100%" alt="Jaydip Chavan — Software Developer · Pune, India" src="./cards/header-light.svg?v=3"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/about-dark.svg"><img width="100%" alt="About Jaydip Chavan — B.Tech in Computer Engineering · VIIT Pune, 2027 Built React interfaces as a frontend intern at Foundora AI. I build web apps and work on AI for audio and video analysis. Software engineering internships and graduate roles." src="./cards/about-light.svg"></picture></p>
 
