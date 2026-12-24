@@ -4,11 +4,11 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stack-dark.svg"><img width="100%" alt="Tools — React, TypeScript, JavaScript, Tailwind, Node.js, FastAPI, Python, Java, MongoDB, MySQL, Redis, Git" src="./cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg"><img width="100%" alt="Commits 105 · Pull requests 13 · Issues 0 · Stars 0 · Repositories 16" src="./cards/stats-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg"><img width="100%" alt="Commits 105 · Pull requests 13 · Issues 0 · Stars 0 · Repositories 17" src="./cards/stats-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg"><img width="100%" alt="TypeScript 57% · Python 17% · JavaScript 10% · CSS 9% · HTML 4% · Other 3%" src="./cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg"><img width="100%" alt="89 contributions · longest streak 2 days" src="./cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg"><img width="100%" alt="91 contributions · longest streak 2 days" src="./cards/streak-light.svg"></picture></p>
 
 ## Selected projects
 
