@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { refresh } from "./fetch.mjs";
 const read = (f) => JSON.parse(readFileSync(f + ".json", "utf8")),
   p = read("profile"),
-  face = read("portrait"),
+  face = read("portrait-colors"),
   logos = read("logos");
 if (process.argv.includes("--live")) await refresh(p.user);
 const d = read("snapshot");
@@ -164,35 +164,20 @@ for (const dark of [true, false]) {
   let pixels = "",
     noise = "",
     names = "";
-  const palette = [
-    "161013",
-    "201518",
-    "30191d",
-    "472023",
-    "622627",
-    "862b29",
-    "a83931",
-    "cc4337",
-    "e95442",
-    "ff7150",
-    "ff9468",
-    "ffb886",
-    "ffdbc0",
-    "ffe6d3",
-    "fff0dd",
-    "fff8ea",
-  ];
+  // Render the source portrait's own colors on a 56x56 square grid.
+  // Keep the existing header layout and staggered reveal animation.
+  const portraitSize = face.length;
+  const pixelPitch = 280 / portraitSize;
   for (let k = 0; k < 18; k++) {
     let batch = "";
     face.forEach((row, y) =>
-      [...row].forEach((ch, x) => {
-        let v = parseInt(ch, 16);
+      row.forEach((color, x) => {
         if ((x + y * 2) % 18 === k)
           batch += square(
-            32 + x * 7,
-            30 + y * 7,
-            6,
-            v >= 10 && v <= 13 ? empty : "#" + palette[v],
+            32 + x * pixelPitch,
+            30 + y * pixelPitch,
+            pixelPitch - 0.65,
+            color,
             1,
           );
       }),
