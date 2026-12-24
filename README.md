@@ -1,14 +1,14 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/header-dark.svg?v=3"><img width="100%" alt="Jaydip Chavan — Software Developer · Pune, India" src="./cards/header-light.svg?v=3"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/header-dark.svg"><img width="100%" alt="Jaydip Chavan — Software Developer · Pune, India" src="./cards/header-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/about-dark.svg"><img width="100%" alt="About Jaydip Chavan — B.Tech in Computer Engineering · VIIT Pune, 2027 Built React interfaces as a frontend intern at Foundora AI. I build web apps and work on AI for audio and video analysis. Software engineering internships and graduate roles." src="./cards/about-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stack-dark.svg"><img width="100%" alt="Tools — React, TypeScript, JavaScript, Tailwind, Node.js, FastAPI, Python, Java, MongoDB, MySQL, Redis, Git" src="./cards/stack-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg"><img width="100%" alt="Commits 106 · Pull requests 13 · Issues 0 · Stars 0 · Repositories 17" src="./cards/stats-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg"><img width="100%" alt="Commits 108 · Pull requests 13 · Issues 0 · Stars 0 · Repositories 17" src="./cards/stats-light.svg"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg"><img width="100%" alt="TypeScript 56% · Python 19% · JavaScript 9% · CSS 9% · HTML 4% · Other 3%" src="./cards/languages-light.svg"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg"><img width="100%" alt="92 contributions · longest streak 2 days" src="./cards/streak-light.svg"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg"><img width="100%" alt="93 contributions · longest streak 2 days" src="./cards/streak-light.svg"></picture></p>
 
 ## Selected projects
 
