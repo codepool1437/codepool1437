@@ -1,0 +1,61 @@
+{
+  "user": "codepool1437",
+  "name": "Jaydip Chavan",
+  "role": "Software Developer",
+  "location": "Pune, India",
+  "about": [
+    ["Education", "B.Tech in Computer Engineering · VIIT Pune, 2027"],
+    [
+      "Experience",
+      "Built React interfaces as a frontend intern at Foundora AI."
+    ],
+    ["Focus", "I build web apps and work on AI for audio and video analysis."],
+    ["Seeking", "Software engineering internships and graduate roles."]
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind",
+    "Node.js",
+    "FastAPI",
+    "Python",
+    "Java",
+    "MongoDB",
+    "MySQL",
+    "Redis",
+    "Git"
+  ],
+  "projects": [
+    [
+      "PathFinder-AI",
+      "PathFinder AI",
+      "Turns a résumé into a learning plan.",
+      "FastAPI · LangGraph · React"
+    ],
+    [
+      "YieldShare",
+      "YieldShare",
+      "Trade farm produce for equipment use.",
+      "React · Express · MongoDB"
+    ],
+    [
+      "suspicious-activity-detection",
+      "Retail Video Analytics",
+      "Flags activity for review in store footage.",
+      "Python · YOLO · OpenCV"
+    ],
+    [
+      "EduManager",
+      "EduManager",
+      "Manage school records in one place.",
+      "Next.js · TypeScript · MySQL"
+    ]
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/jaydip-chavan-bb66b8306/",
+    "GitHub": "https://github.com/codepool1437",
+    "LeetCode": "https://leetcode.com/u/Jaydip_Chavan/",
+    "Kaggle": "https://www.kaggle.com/incognitotemporary"
+  }
+}
